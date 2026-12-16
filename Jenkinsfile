@@ -56,7 +56,7 @@ pipeline {
 
     post {
         success {
-            echo 'Application built and Docker image pushed successfully.'
+            echo 'Pipeline executed successfully!'
         }
         failure {
             echo 'Pipeline failed. Check Console Output.'
